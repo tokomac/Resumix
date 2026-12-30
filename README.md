@@ -41,7 +41,7 @@ Resumixは、Apple Musicライブラリを快適に管理できるiOSアプリ�
 
 ## 💻 対応環境
 
-- **iOS**: 17.0以降
+- **iOS**: 17.6以降
 - **デバイス**: iPhone、iPad
 - **必要条件**: Apple Musicサブスクリプション
 
@@ -110,7 +110,7 @@ Resumix is an iOS application for managing your Apple Music library. It provides
 
 ## 💻 Requirements
 
-- **iOS**: 17.0 or later
+- **iOS**: 17.6 or later
 - **Devices**: iPhone, iPad
 - **Prerequisites**: Apple Music subscription
 
